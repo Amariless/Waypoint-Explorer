@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/Waypoint-Explorer/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/Waypoint-Explorer?label=version&color=1f8ad2" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/Waypoint-Explorer/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/Waypoint-Explorer.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-MIT-3d444d" alt="MIT license">
   <img src="https://img.shields.io/badge/platform-Linux-3d444d" alt="Linux">
 </p>
