@@ -131,15 +131,22 @@ Repeat it with the scripts in [`scripts/benchmark`](https://github.com/Amariless
 </details>
 
 <details>
-<summary><b>What's new in 1.0</b></summary>
+<summary><b>What's new in 1.1</b></summary>
 <br>
 
-- Copying or moving to a disk that fills up, or cancelling halfway, no longer leaves half-copied files behind.
-- A folder can no longer be copied or moved into itself.
-- Taking a file out of an archive never overwrites one of yours: it is saved with another name.
-- Moving between disks checks the copy before the original is removed.
-- *Show in folder* from other apps works with every kind of install.
-- Windows never open bigger than the screen (1.0.2).
+**Your files are safer**
+
+- Moving, pasting or deleting inside a compressed file can no longer delete or overwrite other files by mistake.
+- When moving between drives, the original is removed only if the copy arrived complete.
+- If something fails or you cancel it halfway, you can undo what was already done.
+- Removing duplicates can no longer leave you without any copy.
+- Folders with tens of thousands of files can now be compressed, extracted and deleted.
+
+**It looks better**
+
+- Menus and lists highlight a single row: the one you are about to choose.
+- Text that was unreadable or cut off is fixed, also on small or scaled screens.
+- *Open with* lists apps in order, without repeats, with a star on the default one.
 
 </details>
 
@@ -150,15 +157,15 @@ Repeat it with the scripts in [`scripts/benchmark`](https://github.com/Amariless
 | Your system | File to download | How to install |
 |:---|:---|:---|
 | **Any Linux** with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Mint 21, Fedora, openSUSE, Arch and newer) | [`Waypoint-Explorer-x86_64.AppImage`](https://github.com/Amariless/Waypoint-Explorer/releases/latest/download/Waypoint-Explorer-x86_64.AppImage) | Make it executable (`chmod +x`) and open it. GTK comes inside. It updates itself. |
-| **Debian 13, Ubuntu 24.04, Mint 22** or newer | `waypoint-explorer_1.0.2_amd64.deb` from the [latest release](https://github.com/Amariless/Waypoint-Explorer/releases/latest) | `sudo apt install ./waypoint-explorer_1.0.2_amd64.deb` |
-| **Fedora 40, openSUSE Tumbleweed** or newer | `waypoint-explorer-1.0.2-1.x86_64.rpm` from the [latest release](https://github.com/Amariless/Waypoint-Explorer/releases/latest) | `sudo dnf install ./waypoint-explorer-1.0.2-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./waypoint-explorer-1.0.2-1.x86_64.rpm` |
+| **Debian 13, Ubuntu 24.04, Mint 22** or newer | `waypoint-explorer_1.1.0_amd64.deb` from the [latest release](https://github.com/Amariless/Waypoint-Explorer/releases/latest) | `sudo apt install ./waypoint-explorer_1.1.0_amd64.deb` |
+| **Fedora 40, openSUSE Tumbleweed** or newer | `waypoint-explorer-1.1.0-1.x86_64.rpm` from the [latest release](https://github.com/Amariless/Waypoint-Explorer/releases/latest) | `sudo dnf install ./waypoint-explorer-1.1.0-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./waypoint-explorer-1.1.0-1.x86_64.rpm` |
 | **Install for your user only**, no password (needs GTK 4.12) | [`waypoint-explorer-linux-x86_64.tar.gz`](https://github.com/Amariless/Waypoint-Explorer/releases/latest/download/waypoint-explorer-linux-x86_64.tar.gz) | Extract it and run `./instalar.sh`. `./desinstalar.sh` removes it. |
 
 </div>
 
 Not sure? Take the **AppImage**.
 
-**Tested:** version 1.0.2 was installed and opened on Ubuntu 24.04 and Debian 13 (`.deb`), Fedora 44 and openSUSE Tumbleweed (`.rpm`), and Ubuntu 22.04, Debian 13, Fedora 44 and openSUSE Tumbleweed (AppImage). Version 1.0.0 was also tested on Linux Mint 22.3, Ubuntu 26.04, Fedora 45 and Manjaro.
+**Tested:** version 1.1.0 was installed and opened on Ubuntu 24.04 and Debian 13 (`.deb`), Fedora 44 and openSUSE Tumbleweed (`.rpm`), and Ubuntu 22.04, Debian 13, Fedora 44 and openSUSE Tumbleweed (AppImage). Version 1.0.0 was also tested on Linux Mint 22.3, Ubuntu 26.04, Fedora 45 and Manjaro.
 
 **Updates:** when there is a new version, Waypoint shows a notice with an *Install and restart* button. Turn the check off in *Preferences → System*, look by hand from the same place, or run `waypoint-explorer --update`.
 
